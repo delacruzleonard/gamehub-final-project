@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="24dp">
+
+    <!-- Header: Avatar, Name, Date -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/review_avatar_card"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="#333333"
+            app:strokeWidth="0dp"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="12dp">
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center"
+                android:src="@drawable/game_logo" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/review_avatar_card"
+            android:layout_centerVertical="true"
+            android:orientation="vertical">
+            
+            <TextView
+                android:id="@+id/review_username"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Username"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <!-- Stars and Platform info -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="2dp">
+                
+                <LinearLayout
+                    android:id="@+id/review_stars_container"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="2dp">
+                    <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/star_icon" app:tint="#7C4DFF" />
+                    <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/star_icon" app:tint="#7C4DFF" />
+                    <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/star_icon" app:tint="#7C4DFF" />
+                    <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/star_icon" app:tint="#7C4DFF" />
+                    <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/star_icon" app:tint="#7C4DFF" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/review_meta_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Platform: PC | Playtime: 15h"
+                    android:textColor="#94A3B8"
+                    android:textSize="9sp" />
+            </LinearLayout>
+            
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/review_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="2026-03-15"
+            android:textColor="#94A3B8"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <!-- Review Text -->
+    <TextView
+        android:id="@+id/review_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Review goes here..."
+        android:textColor="#E2E8F0"
+        android:textSize="13sp"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Developer Response (Hidden manually when inactive) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/review_dev_response_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="44dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="8dp"
+        app:cardBackgroundColor="#1A122E"
+        app:strokeColor="#3C2A5D"
+        app:strokeWidth="1dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DEVELOPER'S RESPONSE:"
+                android:textColor="#A084E8"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/review_dev_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="response text..."
+                android:textColor="#E2E8F0"
+                android:textSize="12sp"
+                android:lineSpacingExtra="2dp" />
+                
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Interaction Bar (Thumbs / Comments) -->
+    <LinearLayout
+        android:id="@+id/review_actions_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginStart="44dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginEnd="6dp"
+            android:src="@android:drawable/ic_menu_view"
+            app:tint="#94A3B8" />
+
+        <TextView
+            android:id="@+id/review_helpful_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="248 Helpful"
+            android:textColor="#94A3B8"
+            android:textSize="11sp"
+            android:layout_marginEnd="16dp" />
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginEnd="6dp"
+            android:src="@android:drawable/ic_menu_edit"
+            app:tint="#94A3B8" />
+
+        <TextView
+            android:id="@+id/review_comment_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12 Comments"
+            android:textColor="#94A3B8"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

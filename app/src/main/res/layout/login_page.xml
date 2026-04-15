@@ -1,0 +1,316 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/login"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ScrollView
+        android:id="@+id/rym5dnmutlve"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="#160F23">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+             <LinearLayout
+                android:id="@+id/rqnf51ouirpb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#160F23"
+                android:orientation="vertical"
+                android:paddingBottom="6dp">
+
+                 <LinearLayout
+                     android:id="@+id/rq1v5dqmci4"
+                     android:layout_width="match_parent"
+                     android:layout_height="224dp"
+                     android:gravity="center_horizontal"
+                     android:orientation="vertical"
+                     android:paddingTop="4dp">
+
+                     <ImageView
+                         android:id="@+id/rd6nthuqolr6"
+                         android:layout_width="match_parent"
+                         android:layout_height="234dp"
+                         android:layout_marginTop="0dp"
+                         android:scaleType="fitCenter"
+                         android:src="@drawable/login_logo" />
+
+                     <LinearLayout
+                         android:id="@+id/rr5k7018xmi"
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:layout_marginBottom="32dp"
+                         android:orientation="vertical"
+                         android:paddingVertical="3dp" />
+                 </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/rjp2j55m2j6s"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="24dp"
+                    android:paddingBottom="32dp">
+
+                    <LinearLayout
+                        android:id="@+id/r7yrqk6solhx"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:orientation="vertical"
+                        android:paddingBottom="1dp">
+
+                        <TextView
+                            android:id="@+id/rg1qxxi17pgg"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Welcome Back"
+                            android:textColor="#F1F5F9"
+                            android:textSize="24sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/romqwk9teqxo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingBottom="1dp">
+
+                        <TextView
+                            android:id="@+id/r4pm2bprk2ah"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Please enter your details to sign in"
+                            android:textColor="#94A3B8"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/reaovx7jjva"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Email Field -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="24dp"
+                        android:layout_marginBottom="8dp"
+                        android:text="Email Address"
+                        android:textColor="#E2E8F0"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/email_input_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="24dp"
+                        android:layout_marginBottom="20dp"
+                        app:errorEnabled="true"
+                        app:errorTextColor="@color/purple_primary"
+                        app:hintEnabled="false">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/login_page_bg2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:layout_marginEnd="13dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/email" />
+
+                            <EditText
+                                android:id="@+id/email_add"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:background="@android:color/transparent"
+                                android:hint="name@example.com"
+                                android:inputType="textEmailAddress"
+                                android:textColor="#F1F5F9"
+                                android:textColorHint="#64748B"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Password Field -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="24dp"
+                        android:layout_marginBottom="8dp"
+                        android:text="Password"
+                        android:textColor="#E2E8F0"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/password_input_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="24dp"
+                        android:layout_marginBottom="16dp"
+                        app:errorEnabled="true"
+                        app:errorTextColor="@color/purple_primary"
+                        app:hintEnabled="false">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/login_page_bg2"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <ImageView
+                                android:layout_width="16dp"
+                                android:layout_height="20dp"
+                                android:layout_marginEnd="17dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/password" />
+
+                            <EditText
+                                android:id="@+id/pass"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="11dp"
+                                android:layout_weight="1"
+                                android:background="@android:color/transparent"
+                                android:hint="Enter your password"
+                                android:inputType="textPassword"
+                                android:textColor="#F1F5F9"
+                                android:textColorHint="#64748B"
+                                android:textCursorDrawable="@null"
+                                android:textSize="15sp" />
+
+                            <ImageView
+                                android:id="@+id/r76hgukgdal9"
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:scaleType="centerInside"
+                                android:padding="4dp"
+                                android:alpha="0.6"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                app:tint="#F1F5F9"
+                                android:src="@drawable/eye" />
+                        </LinearLayout>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="21dp"
+                        android:gravity="end"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/forgot_pass"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="25dp"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:padding="4dp"
+                            android:text="Forgot Password?"
+                            android:textColor="#9152FF"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Processing State Indicator -->
+                    <ProgressBar
+                        android:id="@+id/login_progress"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center"
+                        android:indeterminateTint="@color/purple_primary"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/login_button"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="24dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/bg_button_purple"
+                        android:clickable="true"
+                        android:elevation="6dp"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingVertical="14dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="9dp"
+                            android:text="Login"
+                            android:textColor="#FFFFFF"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/login_button" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/sign_up"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="24dp"
+                    android:paddingVertical="32dp">
+
+                    <TextView
+                        android:id="@+id/rc4o5gj2eoxb"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:text="Don't have an account? "
+                        android:textColor="#94A3B8"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/sign_up_link"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:padding="4dp"
+                        android:text="Sign Up"
+                        android:textColor="#9152FF"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

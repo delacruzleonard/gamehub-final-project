@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. The Divider Layer (Changed to Black as requested) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#0F0F0F" />
+        </shape>
+    </item>
+    <!-- 2. The Main Background Layer (Starts 1.5dp from the top, covering the rest) -->
+    <item android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#0F0F0F" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.GAMEHUB" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Dark splash screen to match app -->
+        <item name="android:windowSplashScreenBackground">#000000</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+    </style>
+
+    <style name="Theme.GAMEHUB" parent="Base.Theme.GAMEHUB" />
+
+    <!-- Style to hide the modern selection indicator -->
+    <style name="App.Indicator.Invisible" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+        <item name="android:height">0dp</item>
+        <item name="android:width">0dp</item>
+    </style>
+</resources>
